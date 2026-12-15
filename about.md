@@ -37,8 +37,8 @@ key: page-about
     <div class="myCard">
       <h2>📊 Academic Metrics</h2>
       <ul>
-        <li>Articles: 8</li>
-        <li>Citations: 201</li>
+        <li>Articles: 10</li>
+        <li>Citations: 217</li>
         <li>h-index: 5</li>
       </ul>
     </div>
